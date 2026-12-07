@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="450" viewBox="0 0 1280 450" role="img" aria-labelledby="title description">
+  <title id="title">VersionForest</title>
+  <desc id="description">Every file has a history. A branching version forest turns a directory of copies into related revisions.</desc>
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.2" fill="#375447"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1278" height="448" rx="24" fill="#0D1512" stroke="#345443" stroke-width="2"/>
+  <path d="M763 2H1256Q1278 2 1278 25V425Q1278 448 1256 448H763Z" fill="#1D3328"/>
+  <path d="M763 2H1256Q1278 2 1278 25V425Q1278 448 1256 448H763Z" fill="url(#grid)"/>
+  <path d="M763 2V448" stroke="#365547"/>
+  <g transform="translate(72 63)">
+    <rect width="54" height="54" rx="11" fill="#1D3328" stroke="#70C99B"/>
+    <path d="M27 42V12M27 28H13V18M27 28H41V18" fill="none" stroke="#70C99B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#E1F5E8"><circle cx="13" cy="17" r="3.6"/><circle cx="27" cy="11" r="3.6"/><circle cx="41" cy="17" r="3.6"/></g>
+    <circle cx="27" cy="42" r="4" fill="#70C99B"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="145" y="96" fill="#AFCABC" font-size="15" font-weight="bold" letter-spacing="3">C++17 DATA STRUCTURES CAPSTONE</text>
+    <text x="69" y="232" fill="#E1F5E8" font-size="99" font-weight="bold" letter-spacing="-5">VersionForest</text>
+    <text x="75" y="293" fill="#70C99B" font-size="31">Every file has a history.</text>
+    <text x="75" y="382" fill="#B8D0C2" font-size="20">Intelligent File Version Tracking and Recovery</text>
+  </g>
+  <g fill="none" stroke="#70C99B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M850 227H959M959 227H1010Q1024 227 1024 210V134Q1024 117 1041 117H1114"/>
+    <path d="M959 227H1010Q1024 227 1024 245V317Q1024 335 1041 335H1114"/>
+    <path d="M1114 117H1196" stroke="#A5BEAF" stroke-dasharray="5 8" stroke-width="2.5"/>
+  </g>
+  <g stroke="#70C99B" stroke-width="3"><circle cx="850" cy="227" r="14" fill="#1D3328"/><circle cx="959" cy="227" r="17" fill="#70C99B"/><circle cx="1114" cy="117" r="16" fill="#E1F5E8"/><circle cx="1114" cy="335" r="16" fill="#E1F5E8"/></g>
+  <circle cx="1196" cy="117" r="10" fill="#1D3328" stroke="#A5BEAF" stroke-width="2"/>
+  <g font-family="Consolas, monospace" font-size="15" fill="#E1F5E8">
+    <text x="822" y="270">root</text><text x="949" y="270">v2</text><text x="1090" y="85">final</text><text x="1090" y="377">alternate</text><text x="1178" y="155" font-size="13" fill="#B8D0C2">alias</text>
+  </g>
+</svg>

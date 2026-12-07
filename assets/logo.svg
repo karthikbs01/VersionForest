@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">VersionForest branching tree mark</title>
+  <rect x="2" y="2" width="124" height="124" rx="25" fill="#0D1512" stroke="#70C99B" stroke-width="2"/>
+  <path d="M64 99V66M64 66V31M64 66H32V43M64 66H96V43" fill="none" stroke="#70C99B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#E1F5E8">
+    <circle cx="32" cy="40" r="8"/><circle cx="64" cy="28" r="8"/><circle cx="96" cy="40" r="8"/>
+  </g>
+  <circle cx="64" cy="66" r="7" fill="#0D1512" stroke="#70C99B" stroke-width="4"/>
+  <circle cx="64" cy="100" r="8" fill="#70C99B"/>
+</svg>

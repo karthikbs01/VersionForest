@@ -1,0 +1,34 @@
+name: Build and test
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ctest:
+    name: ${{ matrix.toolchain }} / C++17
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-24.04
+            toolchain: Linux GCC
+            flags: -Wall -Wextra -Wpedantic -Werror
+          - os: windows-latest
+            toolchain: Windows MSVC
+            flags: /EHsc /W4 /WX
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Configure
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON "-DCMAKE_CXX_FLAGS=${{ matrix.flags }}"
+      - name: Build
+        run: cmake --build build --config Release --parallel
+      - name: Run CTest
+        run: ctest --test-dir build -C Release --output-on-failure

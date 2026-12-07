@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="512" viewBox="0 0 1200 512" role="img" aria-labelledby="title desc">
+  <title id="title">VersionForest custom data structures</title>
+  <desc id="desc">The N-ary forest uses parent, first-child and sibling links. A chained hash table indexes keys, a trie indexes name prefixes, and a dynamic array stores records and traversal output.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#70C99B"/></marker></defs>
+  <rect x="1" y="1" width="1198" height="510" rx="22" fill="#0D1512" stroke="#345443" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="44" y="60" fill="#E1F5E8" font-size="30" font-weight="bold">The forest stores version relationships</text>
+    <path d="M640 104V456" stroke="#39594A"/>
+    <g fill="none" stroke="#70C99B" stroke-width="2.5" marker-end="url(#arrow)"><path d="M150 184V260"/><path d="M184 261V185"/><path d="M255 288H371"/><path d="M150 316V390"/></g>
+    <g fill="#1D3328" stroke="#5B9F7D"><rect x="60" y="131" width="196" height="54" rx="7"/><rect x="60" y="261" width="196" height="54" rx="7"/><rect x="377" y="261" width="202" height="54" rx="7"/><rect x="60" y="391" width="196" height="54" rx="7"/></g>
+    <g fill="#E1F5E8" font-size="19" font-weight="bold"><text x="82" y="165">Parent revision</text><text x="82" y="295">First child</text><text x="399" y="295">Sibling revision</text><text x="82" y="425">Child revision</text></g>
+    <g fill="#A9CDB8" font-size="15"><text x="55" y="226">firstChild</text><text x="197" y="226">parent</text><text x="269" y="271">nextSibling</text><text x="163" y="360">firstChild</text></g>
+    <g fill="#70C99B" font-size="20" font-weight="bold"><text x="682" y="140">Chained hash table</text><text x="682" y="248">Filename trie</text><text x="682" y="356">Dynamic array</text></g>
+    <g fill="#E1F5E8" font-size="17"><text x="682" y="174">Bucket chains resolve key collisions.</text><text x="682" y="201">The ID table also owns forest nodes.</text><text x="682" y="282">Shared prefixes narrow name lookup.</text><text x="682" y="309">Canonical and alias names point to revision groups.</text><text x="682" y="390">Contiguous slots store records and traversal output.</text><text x="682" y="417">Capacity grows geometrically.</text></g>
+  </g>
+</svg>

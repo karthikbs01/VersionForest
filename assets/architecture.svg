@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">VersionForest processing pipeline</title>
+  <desc id="desc">Scan into records, group exact copies, retrieve candidates from names and fallback, score and infer a parent, then build the forest for inspection, recovery and correction.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#518264"/></marker></defs>
+  <rect x="1" y="1" width="1198" height="438" rx="22" fill="#E1F5E8" stroke="#B5D3C0" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0D1512">
+    <text x="44" y="59" font-size="30" font-weight="bold">From directory to version forest</text>
+    <text x="44" y="89" font-size="16" fill="#405B4D">File bytes and metadata stay in the scan. Only canonical revisions become nodes.</text>
+    <g fill="none" stroke="#518264" stroke-width="2.5" marker-end="url(#arrow)">
+      <path d="M240 178H268"/><path d="M469 178H497"/><path d="M698 178H726"/><path d="M927 178H955"/>
+      <path d="M1057 237V273H965V302"/>
+    </g>
+    <g fill="#F5FCF7" stroke="#AFCCB9"><rect x="44" y="117" width="196" height="120" rx="8"/><rect x="273" y="117" width="196" height="120" rx="8"/><rect x="502" y="117" width="196" height="120" rx="8"/><rect x="731" y="117" width="196" height="120" rx="8"/></g>
+    <rect x="960" y="117" width="196" height="120" rx="8" fill="#1D3328"/>
+    <g font-size="19" font-weight="bold"><text x="60" y="152">Scan files</text><text x="289" y="152">Group copies</text><text x="518" y="152">Find candidates</text><text x="747" y="152">Infer a parent</text><text x="976" y="152" fill="#E1F5E8">Build the forest</text></g>
+    <g font-size="15" fill="#405B4D"><text x="60" y="185">Bytes and metadata<tspan x="60" dy="22">Dynamic array</tspan></text><text x="289" y="185">FNV-1a and byte check<tspan x="289" dy="22">Chained hash table</tspan></text><text x="518" y="185">Name normalization<tspan x="518" dy="22">Trie and content fallback</tspan></text><text x="747" y="185">Word-set Jaccard<tspan x="747" dy="22">Order and evidence</tspan></text><text x="976" y="185" fill="#C4DFCD">N-ary trees<tspan x="976" dy="22">Aliases, edge evidence</tspan></text></g>
+    <path d="M44 274H721" stroke="#AFCCB9"/>
+    <text x="44" y="313" font-size="19" font-weight="bold">Content fallback</text><text x="44" y="341" font-size="15" fill="#405B4D">When filename candidates yield no qualifying parent,</text><text x="44" y="363" font-size="15" fill="#405B4D">score the remaining earlier revisions that pass the size bound.</text>
+    <text x="521" y="313" font-size="19" font-weight="bold">Edge evidence</text><text x="521" y="341" font-size="15" fill="#405B4D">Store the score and uncertainty flags.</text><text x="521" y="363" font-size="15" fill="#405B4D">Repeat the same tie-break order.</text>
+    <rect x="783" y="307" width="373" height="81" rx="8" fill="#C5E4D1"/>
+    <text x="803" y="337" font-size="19" font-weight="bold">Inspect, compare, recover, correct</text><text x="803" y="365" font-size="15" fill="#294638">CLI reads stored bytes for verified export.</text>
+  </g>
+</svg>

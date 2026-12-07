@@ -1,0 +1,23 @@
+Captured VersionForest stdout. Repeated menus omitted. Inputs are listed above each excerpt.
+
+INPUT 1 / datasets/sample_files
+Directory path > Scan complete. Files scanned: 6
+
+INPUT 5 / default threshold
+Similarity threshold [0.50] > Analysis complete. Unique versions: 5
+Filename-candidate comparisons: 6
+Content fallback comparisons: 0
+Pairs skipped by word-count bound: 4
+
+INPUT 6
+Version trees
+Inferred and manually corrected relationships are labeled.
+#1 report.txt
+`-- #5 report_v2.txt [inferred, Jaccard 0.515, uncertain] [branch]
+    |-- #3 report_final.txt [inferred, Jaccard 0.575, uncertain] [leaf/latest] (aliases: #4 report_final_copy.txt)
+    `-- #2 report_alternative.txt [inferred, Jaccard 0.571, uncertain] [leaf/latest]
+#6 shopping_list.txt [leaf/latest]
+
+INPUT 11 / 1 / exports/report.recovered.txt
+Recovery exports content from this scan. Permanently deleted files are outside its scope.
+Available version file ID > New destination file path > Recovered #1 to exports/report.recovered.txt. Verified 134 bytes.

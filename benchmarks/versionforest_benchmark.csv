@@ -1,0 +1,7 @@
+dataset,method,files,unique_versions,similarity_comparisons,median_ms,inferred_relationships,matching_parents,parent_agreement,correct_parents,parent_accuracy,correct_relationships,expected_relationships,precision,recall,trials,threshold
+stable_names,exhaustive,100,96,4560,1.461500,84,96,1.000000,96,1.000000,84,84,1.000000,1.000000,5,0.500000
+stable_names,trie_guided,100,96,402,0.988100,84,96,1.000000,96,1.000000,84,84,1.000000,1.000000,5,0.500000
+renamed_files,exhaustive,100,96,4560,1.431800,84,96,1.000000,96,1.000000,84,84,1.000000,1.000000,5,0.500000
+renamed_files,trie_guided,100,96,4560,1.480000,84,96,1.000000,96,1.000000,84,84,1.000000,1.000000,5,0.500000
+misleading_names,exhaustive,70,68,2278,0.826700,58,67,0.985294,68,1.000000,58,58,1.000000,1.000000,5,0.500000
+misleading_names,trie_guided,70,68,272,0.585100,58,67,0.985294,67,0.985294,57,58,0.982759,0.982759,5,0.500000

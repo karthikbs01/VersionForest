@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="496" viewBox="0 0 1200 496" role="img" aria-labelledby="title desc">
+<title id="title">VersionForest synthetic benchmark</title>
+<desc id="desc">Grouped horizontal bars compare exhaustive and trie-guided similarity calls and measured median milliseconds across three datasets. Exact figures are also in the README table.</desc>
+<rect x="1" y="1" width="1198" height="494" rx="20" fill="#E1F5E8" stroke="#AFCCB9" stroke-width="2"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="42" y="54" font-size="29" fill="#0D1512" font-weight="bold">Work saved depends on filenames</text>
+<text x="42" y="82" font-size="15" fill="#405B4D">Same Jaccard threshold of 0.50. Runtime is the median of five runs per method.</text>
+<rect x="849" y="56" width="16.00" height="16" rx="3" fill="#365C48"/>
+<text x="873" y="69" font-size="15" fill="#0D1512">Exhaustive</text>
+<rect x="997" y="56" width="16.00" height="16" rx="3" fill="#70C99B"/>
+<text x="1021" y="69" font-size="15" fill="#0D1512">Trie guided</text>
+<path d="M600 116V450" stroke="#AFCCB9"/>
+<text x="42" y="138" font-size="21" fill="#0D1512" font-weight="bold">Content similarity calls</text>
+<text x="42" y="177" font-size="15" fill="#0D1512" font-weight="bold">Stable names</text>
+<rect x="42" y="189" width="375.00" height="16" rx="3" fill="#365C48"/>
+<text x="426.0" y="202" font-size="14" fill="#0D1512" font-weight="bold">4,560</text>
+<rect x="42" y="213" width="33.06" height="16" rx="3" fill="#70C99B"/>
+<text x="84.05921052631578" y="226" font-size="14" fill="#0D1512" font-weight="bold">402</text>
+<text x="42" y="276" font-size="15" fill="#0D1512" font-weight="bold">Renamed files</text>
+<rect x="42" y="288" width="375.00" height="16" rx="3" fill="#365C48"/>
+<text x="426.0" y="301" font-size="14" fill="#0D1512" font-weight="bold">4,560</text>
+<rect x="42" y="312" width="375.00" height="16" rx="3" fill="#70C99B"/>
+<text x="426.0" y="325" font-size="14" fill="#0D1512" font-weight="bold">4,560</text>
+<text x="42" y="375" font-size="15" fill="#0D1512" font-weight="bold">Misleading names</text>
+<rect x="42" y="387" width="187.34" height="16" rx="3" fill="#365C48"/>
+<text x="238.33552631578948" y="400" font-size="14" fill="#0D1512" font-weight="bold">2,278</text>
+<rect x="42" y="411" width="22.37" height="16" rx="3" fill="#70C99B"/>
+<text x="73.36842105263158" y="424" font-size="14" fill="#0D1512" font-weight="bold">272</text>
+<text x="644" y="138" font-size="21" fill="#0D1512" font-weight="bold">Median analysis time (ms)</text>
+<text x="644" y="177" font-size="15" fill="#0D1512" font-weight="bold">Stable names</text>
+<rect x="644" y="189" width="370.31" height="16" rx="3" fill="#365C48"/>
+<text x="1023.3125" y="202" font-size="14" fill="#0D1512" font-weight="bold">1.462</text>
+<rect x="644" y="213" width="250.36" height="16" rx="3" fill="#70C99B"/>
+<text x="903.3631756756756" y="226" font-size="14" fill="#0D1512" font-weight="bold">0.988</text>
+<text x="644" y="276" font-size="15" fill="#0D1512" font-weight="bold">Renamed files</text>
+<rect x="644" y="288" width="362.79" height="16" rx="3" fill="#365C48"/>
+<text x="1015.7871621621621" y="301" font-size="14" fill="#0D1512" font-weight="bold">1.432</text>
+<rect x="644" y="312" width="375.00" height="16" rx="3" fill="#70C99B"/>
+<text x="1028.0" y="325" font-size="14" fill="#0D1512" font-weight="bold">1.480</text>
+<text x="644" y="375" font-size="15" fill="#0D1512" font-weight="bold">Misleading names</text>
+<rect x="644" y="387" width="209.47" height="16" rx="3" fill="#365C48"/>
+<text x="862.4679054054054" y="400" font-size="14" fill="#0D1512" font-weight="bold">0.827</text>
+<rect x="644" y="411" width="148.25" height="16" rx="3" fill="#70C99B"/>
+<text x="801.2516891891892" y="424" font-size="14" fill="#0D1512" font-weight="bold">0.585</text>
+<text x="42" y="467" font-size="13" fill="#405B4D">Source: benchmarks/versionforest_benchmark.csv</text>
+</g></svg>
