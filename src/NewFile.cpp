@@ -59,7 +59,8 @@ NewFileResult writeNewVerifiedFile(const std::filesystem::path& destination, std
         return {NewFileStatus::Failed, "Could not open the new file for writing. An empty file may remain."};
     }
 
-    std::unique_ptr<std::FILE, decltype(&std::fclose)> stream(file, &std::fclose);
+    const auto closeFile = [](std::FILE* handle) noexcept { std::fclose(handle); };
+    std::unique_ptr<std::FILE, decltype(closeFile)> stream(file, closeFile);
     if ((!bytes.empty() && std::fwrite(bytes.data(), 1, bytes.size(), file) != bytes.size()) ||
         std::fflush(file) != 0 || std::fseek(file, 0, SEEK_SET) != 0) {
         return {NewFileStatus::Failed, "Could not finish writing. The new file may be incomplete."};
